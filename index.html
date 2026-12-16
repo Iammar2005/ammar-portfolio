@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="Portfolio för Ammar Imeri – Informationsarkitektstudent och webbutvecklare med fokus på moderna, användarvänliga digitala lösningar."
+    content="Ammar Imeri bygger mobilanpassade hemsidor, prisväljare och offertformulär för företag i Skåne. Prova en interaktiv demo för bilvård."
   />
   <meta name="theme-color" content="#0a0a0f" />
-  <title>Ammar Imeri | Portfolio</title>
+  <title>Ammar Imeri | Webbutveckling i Skåne</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,14 +30,14 @@
         <span class="logo-text">Ammar Imeri</span>
       </a>
 
-      <button class="menu-button" type="button" aria-label="Öppna meny" aria-expanded="false">
+      <button class="menu-button" aria-controls="navigation" type="button" aria-label="Öppna meny" aria-expanded="false">
         <span></span>
         <span></span>
       </button>
 
-      <nav class="nav-links" aria-label="Huvudnavigation">
-        <a href="#about">Om mig</a>
-        <a href="#skills">Kompetenser</a>
+      <nav id="navigation" class="nav-links" aria-label="Huvudnavigation">
+        <a href="#services">Tjänster</a>
+        <a href="#demo">Demo</a>
         <a href="#projects">Projekt</a>
         <a href="#contact">Kontakt</a>
       </nav>
@@ -47,71 +47,57 @@
   <main id="top">
     <section class="hero section">
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Informationsarkitektur • Webbutveckling • UX</p>
-
-          <h1>
-            Jag bygger digitala upplevelser som är
-            <span>tydliga, moderna och användbara.</span>
-          </h1>
-
-          <p class="hero-text">
-            Jag heter Ammar Imeri och studerar Informationsarkitektur vid Malmö universitet.
-            Jag arbetar med frontend, webbtjänster och användarcentrerad design – från idé och
-            struktur till fungerande digital produkt.
-          </p>
-
+        <div class="hero-copy">
+          <p class="eyebrow">Ammar Imeri / Webbutveckling i Skåne</p>
+          <h1>Gör det enkelt<br>att bli <span>kund.</span></h1>
+          <p class="hero-text">Jag bygger hemsidor för småföretag. Besökaren kan jämföra tjänster, se vad det kostar och be om en offert direkt i mobilen.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">
-              Se mina projekt
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a class="btn btn-secondary" href="#contact">Kontakta mig</a>
-          </div>
-
-          <div class="hero-meta">
-            <div>
-              <strong>Malmö</strong>
-              <span>Sweden</span>
-            </div>
-            <div>
-              <strong>Frontend</strong>
-              <span>React / JS / HTML / CSS</span>
-            </div>
-            <div>
-              <strong>Open to</strong>
-              <span>Praktik & möjligheter</span>
-            </div>
+            <a class="btn btn-primary" href="#demo">Prova prisväljaren ↓</a>
+            <a class="btn btn-secondary" href="#contact">Berätta om ditt företag</a>
           </div>
         </div>
 
-        <aside class="hero-card reveal" aria-label="Profilkort">
-          <div class="hero-card-top">
-            <span class="status-dot"></span>
-            <span>Portfolio 2026</span>
-          </div>
-
-          <div class="code-window">
-            <div class="code-window-bar">
-              <span></span><span></span><span></span>
+        <aside id="demo" aria-label="Prova en prisväljare för bilvård" tabindex="-1">
+          <div class="demo-head"><strong>/// Kustglans</strong><small>Bilvård · Demo</small></div>
+          <h2>Vad kostar det?</h2>
+          <form id="quote">
+            <label for="car">Välj bilstorlek</label>
+            <select id="car">
+              <option value="0">Liten bil</option>
+              <option value="1" selected>Mellanstor bil</option>
+              <option value="2">Stor bil</option>
+            </select>
+            <fieldset>
+              <legend>Välj behandling</legend>
+              <label><input type="radio" name="service" value="0">Handtvätt <b>450 kr</b></label>
+              <label><input type="radio" name="service" value="1" checked>Invändig rekond <b>1 590 kr</b></label>
+              <label><input type="radio" name="service" value="2">Helrekond <b>2 990 kr</b></label>
+            </fieldset>
+            <div aria-live="polite">
+              <p id="includes">Dammsugning, klädseltvätt och rengöring av paneler.</p>
+              <div class="total">Exempelpris inkl. moms <output id="sum">1 590 kr</output></div>
             </div>
-            <pre><code><span class="code-key">const</span> developer = {
-  name: <span class="code-string">"Ammar Imeri"</span>,
-  focus: [
-    <span class="code-string">"Frontend"</span>,
-    <span class="code-string">"UX"</span>,
-    <span class="code-string">"Information Architecture"</span>
-  ],
-  mindset: <span class="code-string">"build → test → improve"</span>
-};</code></pre>
-          </div>
-
-          <div class="hero-card-bottom">
-            <span>Scroll to explore</span>
-            <span class="scroll-line"></span>
-          </div>
+            <details>
+              <summary>Förhandsvisa förfrågan</summary>
+              <p id="request"></p>
+            </details>
+            <small>Fiktivt företag och exempelpriser. Inget skickas.</small>
+          </form>
+          <noscript>Aktivera JavaScript för att räkna om priset.</noscript>
         </aside>
       </div>
+    </section>
+
+    <section class="section container" id="services">
+      <p class="eyebrow">Tjänster</p>
+      <h2>Vad vill du förenkla?</h2>
+      <div class="offers">
+        <article><span>01 / Hemsida</span><h3>Visa vad du erbjuder</h3><p>Jag bygger en ny sida eller gör om din befintliga så att tjänster, öppettider och kontaktvägar är lätta att hitta på mobilen.</p></article>
+        <article><span>02 / Prisväljare</span><h3>Förklara vad som ingår</h3><p>Kunden väljer storlek, paket och tillval. Priset räknas om direkt efter dina prisregler, precis som i <a href="#demo">bilvårdsdemon</a>.</p></article>
+        <article><span>03 / Offertformulär</span><h3>Få rätt frågor besvarade</h3><p>Jag anpassar formuläret efter tjänsten så att du får de uppgifter du behöver för att lämna en offert.</p></article>
+      </div>
+      <details><summary>Hur börjar vi?</summary><p>Skicka en länk eller beskriv ditt företag. Vi går igenom vad som behövs och kommer överens om omfattning och pris innan arbetet börjar. Du får se och godkänna sidan före publicering.</p></details>
+      <details><summary>Vem äger domänen?</summary><p>Du registrerar domänen i ditt namn och betalar leverantören direkt. Eventuella kostnader för webbhotell och externa tjänster går vi igenom i förväg.</p></details>
     </section>
 
     <section class="section" id="about">
@@ -134,9 +120,7 @@
           </p>
 
           <p>
-            Just nu fortsätter jag utveckla min portfolio och fördjupa mina kunskaper inom
-            frontend och moderna webblösningar.
-          </p>
+            Jag heter Ammar Imeri och studerar informationsarkitektur vid Malmö universitet. Här kan du också se mina egna projekt och hur jag arbetar med design och kod.</p>
 
           <div class="about-stats">
             <div class="stat-card">
@@ -373,7 +357,7 @@
         <div class="project-cta reveal">
           <div>
             <span class="project-cta-label">Gillar du det du ser?</span>
-            <h3>Har du en möjlighet eller ett projekt där jag kan bidra?</h3>
+            <h3>Vill du bygga något liknande?</h3>
           </div>
           <a class="btn btn-primary" href="#contact">
             Kontakta mig
@@ -387,30 +371,16 @@
       <div class="container">
         <div class="contact-card reveal">
           <p class="eyebrow">04 / Kontakt</p>
-          <h2>Har du ett projekt, en praktikplats eller en möjlighet?</h2>
-          <p>
-            Jag är alltid intresserad av nya möjligheter inom tech, praktik, samarbeten och
-            digital utveckling. Det enklaste sättet att nå mig är via e-post.
-          </p>
-
+          <h2>Vad vill du förbättra på din hemsida?</h2>
+          <p>Mejla gärna en länk och berätta vad du vill att besökaren ska kunna göra. Saknar du hemsida räcker det att beskriva verksamheten.</p>
           <div class="contact-actions">
-            <!-- BYT YOUR_EMAIL@example.com till din riktiga e-postadress innan publicering -->
+            
             <a
               class="btn btn-primary"
-              href="mailto:ammar.ime.05@gmail.com?subject=Kontakt%20via%20portfolio"
+              href="mailto:ammar.ime.05@gmail.com?subject=Webbf%C3%B6rfr%C3%A5gan"
             >
-              Skicka ett mail
+              ammar.ime.05@gmail.com
               <span aria-hidden="true">↗</span>
-            </a>
-
-            <!-- Byt länken nedan till din riktiga LinkedIn-profil -->
-            <a
-              class="btn btn-secondary"
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn ↗
             </a>
 
             <a
@@ -431,10 +401,11 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>© <span id="year"></span> Ammar Imeri</span>
-      <span>Designed & built from scratch.</span>
+      <span>Webbutveckling i Skåne</span>
     </div>
   </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
+
