@@ -1,25 +1,17 @@
-# Ammar Portfolio
+# Ammar Imeri · Portfolio
 
-Personlig portfolio byggd med HTML, CSS och JavaScript.
+A Swedish-language portfolio for my work in information architecture, web development and UX at Malmö University. The site presents four student projects, including a country guide, a budgeting app and a usability study.
 
-## Struktur
+## Explore the site
 
-- `index.html` – innehåll och struktur
-- `style.css` – design och responsiv layout
-- `script.js` – mobilmeny, scroll-animationer och automatiskt årtal
+Open [index.html](index.html) locally in a browser or serve the project folder with VS Code Live Server. No build step is required.
 
-## Starta projektet
+| File | Role |
+| --- | --- |
+| [index.html](index.html) | Page structure, project summaries and contact links |
+| [style.css](style.css) | Typography, spacing and responsive layouts |
+| [script.js](script.js) | Mobile navigation, scroll animations and the footer year |
 
-Öppna projektmappen i VS Code och kör gärna med tillägget **Live Server**.
+## Links
 
-Alternativt kan du öppna `index.html` direkt i webbläsaren.
-
-## Innan publicering
-
-1. Byt `YOUR_EMAIL@example.com` i `index.html` till din riktiga e-postadress.
-2. Byt LinkedIn-länken i `index.html` till din riktiga profil.
-3. Kontrollera att GitHub-länkarna är rätt.
-4. Anpassa text och projektbeskrivningar vid behov.
-5. Lägg gärna till en profilbild i **Om mig** och en projektskärmdump per projekt.
-6. Testa sidan på mobil, surfplatta och dator.
-7. När sidan är klar kan den publiceras via exempelvis Vercel, Netlify eller GitHub Pages.
+[LinkedIn](https://www.linkedin.com/in/ammar-imeri-9555a1339/) · [Travel Country Guide](https://github.com/Iammar2005/TravelCountryGuide)
